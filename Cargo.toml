@@ -10,7 +10,7 @@ color-eyre = "0.6"
 confik = { version = "0.15", default-features = false, features = ["env", "secrecy"] }
 dotenvy = "0.15"
 eyre = "0.6"
-maud = { version = "0.27", features = ["actix-web"] }
+maud = { version = "0.28", features = ["actix-web"] }
 octocrab = "0.55"
 secrecy = "0.10"
 serde = { version = "1", features = ["derive"] }
