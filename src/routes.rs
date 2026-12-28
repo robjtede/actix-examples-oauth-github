@@ -1,7 +1,7 @@
 //! Web server route handlers.
 
 use actix_web::{HttpResponse, Responder, get, web};
-use maud::{Markup, html};
+use maud::{Html, html};
 use octocrab::Octocrab;
 use secrecy::ExposeSecret as _;
 use serde::Deserialize;
@@ -76,7 +76,7 @@ pub async fn auth_github_callback(
     })
 }
 
-fn wrap_body(markup: Markup) -> Markup {
+fn wrap_body(markup: Html) -> Html {
     html! {
         (maud::DOCTYPE);
 
